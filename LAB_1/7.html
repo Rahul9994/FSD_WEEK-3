@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lab 1 - Exercise 7</title>
+
+  <style>
+    /* ex 2 - element selector */
+    p {
+      color: #333399;
+    }
+
+    /* ex 3 - id selector */
+    #note {
+      width: 420px;
+      padding: 10px;
+      border: 2px dashed orange;
+      background-color: #fff8dc;
+    }
+
+    /* ex 4 - class selectors */
+    .done {
+      color: green;
+      font-weight: bold;
+    }
+
+    .todo {
+      color: gray;
+      font-style: italic;
+    }
+
+    /* ex 5 - attribute selector (only links with http in href) */
+    a[href*="http"] {
+      color: crimson;
+    }
+
+    /* ex 6 - pseudo class and pseudo element */
+    a:hover {
+      background-color: yellow;
+    }
+
+    p::first-letter {
+      font-size: 24px;
+      color: maroon;
+    }
+
+    /* ex 7 - every even li */
+    li:nth-child(even) {
+      background-color: #ddeeff;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Web Technologies</h1>
+  <p>These are the things we are learning in the Full Stack Development course this semester.</p>
+
+  <h2>Frontend</h2>
+  <ul>
+    <li class="done">HTML</li>
+    <li class="done">CSS</li>
+    <li class="todo">JavaScript</li>
+    <li class="todo">React</li>
+  </ul>
+
+  <h2>Backend</h2>
+  <ol>
+    <li>Node.js</li>
+    <li>Express</li>
+    <li>MongoDB</li>
+    <li>REST APIs</li>
+  </ol>
+
+  <div id="note">
+    <h3>Note</h3>
+    <p>Week 1 was Python, Week 2 was HTML and this week is all about CSS.</p>
+  </div>
+
+  <p>Links:
+    <a href="https://www.w3schools.com/css/">W3Schools CSS</a> |
+    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">MDN CSS</a> |
+    <a href="#note">Go to note</a>
+  </p>
+
+</body>
+</html>
