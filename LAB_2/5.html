@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lab 2 - Exercise 5</title>
+
+  <style>
+    .box {
+      width: 200px;
+      padding: 20px;
+      border: 5px solid;
+      margin-bottom: 15px;
+      background-color: #e8f4ff;
+    }
+
+    .content {
+      box-sizing: content-box;
+      border-color: royalblue;
+    }
+
+    .border {
+      box-sizing: border-box;
+      border-color: darkorange;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>box-sizing</h2>
+  <p>Both boxes have width: 200px, padding: 20px and border: 5px.</p>
+
+  <div class="box content">
+    content-box<br>
+    total width = 200 + 40 + 10 = 250px
+  </div>
+
+  <div class="box border">
+    border-box<br>
+    total width = 200px
+  </div>
+
+</body>
+</html>
