@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 6 - Option A (Floats)</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #eeeeee;
+    }
+
+    header {
+      padding: 20px;
+      background-color: #283e51;
+      color: white;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    nav {
+      background-color: #1b2a38;
+    }
+
+    nav a {
+      float: left;
+      padding: 12px 18px;
+      color: white;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      background-color: #4b6c8a;
+    }
+
+    /* clearfix so the parent wraps the floated children */
+    .clearfix::after {
+      content: "";
+      display: block;
+      clear: both;
+    }
+
+    .content {
+      float: left;
+      width: 65%;
+      margin: 15px 2%;
+      padding: 15px;
+      box-sizing: border-box;
+      background-color: white;
+    }
+
+    .sidebar {
+      float: left;
+      width: 27%;
+      margin: 15px 2% 15px 0;
+      padding: 15px;
+      box-sizing: border-box;
+      background-color: white;
+    }
+
+    .post {
+      border-bottom: 1px solid #ddd;
+      margin-bottom: 15px;
+    }
+
+    .date {
+      color: gray;
+      font-size: 13px;
+    }
+
+    footer {
+      clear: both;
+      padding: 12px;
+      background-color: #283e51;
+      color: white;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Campus Diaries</h1>
+    <p>A small blog about college life</p>
+  </header>
+
+  <nav class="clearfix">
+    <a href="#">Home</a>
+    <a href="#">Posts</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <div class="clearfix">
+
+    <div class="content">
+      <div class="post">
+        <h2>First Week of Semester 6</h2>
+        <p class="date">10 December 2026</p>
+        <p>The new semester started and the timetable is quite packed. We have Full Stack
+           Development lab every week, which I am enjoying a lot.</p>
+      </div>
+
+      <div class="post">
+        <h2>Learning CSS This Week</h2>
+        <p class="date">17 December 2026</p>
+        <p>This week we did selectors, the box model, positioning, flexbox and grid. Floats
+           were a little confusing at first but clearfix solved my problem.</p>
+      </div>
+    </div>
+
+    <div class="sidebar">
+      <h3>About Me</h3>
+      <p>Hi, I am Rahul, a third year AIE student.</p>
+
+      <h3>Categories</h3>
+      <ul>
+        <li>College</li>
+        <li>Coding</li>
+        <li>Travel</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Campus Diaries</p>
+  </footer>
+
+</body>
+</html>
