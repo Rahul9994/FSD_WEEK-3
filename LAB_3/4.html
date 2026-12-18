@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lab 3 - Exercise 4</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      padding: 15px 20px;
+      background-color: #22445a;
+      color: white;
+    }
+
+    header h2 {
+      margin: 0;
+    }
+
+    /* push content down so the header does not cover it */
+    .page {
+      padding: 80px 20px 20px;
+    }
+
+    .section {
+      height: 400px;
+      margin-bottom: 20px;
+      padding: 10px;
+      background-color: #f0f0f0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>My Website</h2>
+  </header>
+
+  <div class="page">
+    <div class="section">
+      <h3>Section 1</h3>
+      <p>Scroll down. The header stays at the top of the screen.</p>
+    </div>
+    <div class="section">
+      <h3>Section 2</h3>
+      <p>The header is still visible because of position: fixed.</p>
+    </div>
+    <div class="section">
+      <h3>Section 3</h3>
+      <p>Last section.</p>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lab 3 - Exercise 3</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* parent is relative so the sidebar stays inside it */
+    .container {
+      position: relative;
+      min-height: 300px;
+      border: 2px solid #333;
+    }
+
+    .sidebar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 180px;
+      height: 100%;
+      padding: 10px;
+      box-sizing: border-box;
+      background-color: #dde7f0;
+    }
+
+    /* no width given, so it takes the remaining space */
+    .content {
+      margin-left: 180px;
+      padding: 10px 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="sidebar">
+      <h3>Menu</h3>
+      <p>Home</p>
+      <p>Labs</p>
+      <p>Contact</p>
+    </div>
+
+    <div class="content">
+      <h2>Main Content</h2>
+      <p>The sidebar uses position: absolute inside a parent with position: relative.</p>
+      <p>The content area has margin-left equal to the sidebar width so it starts after
+         the sidebar. Its width is not fixed, so if the window becomes bigger or smaller
+         this part also grows or shrinks.</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
