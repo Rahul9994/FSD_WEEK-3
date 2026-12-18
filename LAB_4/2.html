@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 4 - Exercise 2</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      background-color: #1f3b4d;
+    }
+
+    .navbar li {
+      display: inline-block;
+    }
+
+    .navbar a {
+      display: block;
+      padding: 14px 20px;
+      color: white;
+      text-decoration: none;
+    }
+
+    .navbar a:hover {
+      background-color: #3d6e8c;
+    }
+
+    /* for small screens (600px or less) */
+    @media (max-width: 600px) {
+      .navbar li {
+        display: block;
+        border-bottom: 1px solid #335a72;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <ul class="navbar">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Courses</a></li>
+    <li><a href="#">Gallery</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+
+  <p style="padding: 0 20px;">Make the window smaller than 600px and the menu becomes vertical.</p>
+
+</body>
+</html>
